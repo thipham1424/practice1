@@ -38,14 +38,25 @@ ul {
 
 .top-header-wrapper {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 20px;
+  justify-content: space-between;
+}
+
+.search-bar {
+  flex: 1;
+  display: flex;
+  justify-content: center;
 }
 
 .search-bar input {
+  width: 400px;
   padding: 8px 12px;
-  width: 280px;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 30px;
 }
 
 .top-links {
@@ -54,7 +65,28 @@ ul {
   font-size: 14px;
 }
 
-.header-icon {
+.header-icons {
   display: flex;
   gap: 15px;
+}
+
+.header-icons img {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 20px;
+  color: #222;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo .tagline {
+  font-size: 15px;
+  color: #a97be0;
+  font-weight: 300;
 }
