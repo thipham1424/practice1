@@ -30,3 +30,23 @@ ul {
   color: white;
   cursor: pointer;
 }
+
+.top-header {
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.header-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-list {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-list a {
+  font-size: 14px;
+}
