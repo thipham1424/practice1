@@ -30,3 +30,31 @@ ul {
   color: white;
   cursor: pointer;
 }
+
+.top-header {
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.top-header-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-bar input {
+  padding: 8px 12px;
+  width: 280px;
+}
+
+.top-links {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.header-icon {
+  display: flex;
+  gap: 15px;
+}
